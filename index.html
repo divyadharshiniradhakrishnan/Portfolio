@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divyadharshini R – Digital Marketing Portfolio</title>
+<meta name="description" content="Dark-themed personal portfolio of Divyadharshini R, a digital marketing fresher. Covers SEO blog projects, keyword research, internship at 9 Yards Creation and a poster gallery of festival and skill development designs. Similar to a creative freelancer portfolio landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15142a;--s1:#1e1d3a;--s2:#29274c;--tx:#eeebfa;--mu:#aaa6c9;--gold:#f6b73c;--pe:#8f9bff;--ln:rgba(255,255,255,.11);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));height:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Figtree,system-ui,sans-serif;min-height:100%}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.5vw,3.2rem)}h3{font-size:1.35rem}
+p{margin:0 0 1em}a{color:inherit}
+ul{margin:0;padding-left:1.1em}li{margin:.25em 0}li::marker{color:var(--gold)}
+.w{width:min(1120px,92%);margin:auto}
+section{padding:88px 0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(21,20,42,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 1.15rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.logo b{color:var(--gold)}
+.links{display:flex;gap:26px}.links a{text-decoration:none;color:var(--mu);font-size:.95rem}.links a:hover,.links a:focus-visible{color:var(--tx)}
+#mb{display:none;background:none;border:1px solid var(--ln);color:var(--tx);border-radius:10px;padding:6px 12px;font:inherit}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold);transition:.2s}
+.b1{background:var(--gold);color:#241c05}.b1:hover{background:#ffd06e}
+.b2{color:var(--gold)}.b2:hover{background:rgba(246,183,60,.12)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pe);outline-offset:3px}
+.hero{padding:70px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);font-weight:800}
+.by{font-size:1.15rem;color:var(--mu);margin-bottom:18px}.by b{color:var(--tx)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{border:1px solid var(--ln);background:var(--s1);border-radius:999px;padding:5px 14px;font-size:.9rem;color:var(--mu)}
+.tag{font-style:italic;color:var(--pe);margin-bottom:28px}
+.fan{position:relative;height:460px}
+.fan img{position:absolute;width:56%;border-radius:16px;border:1px solid var(--ln);box-shadow:0 24px 60px rgba(0,0,0,.45);animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.fan img:nth-child(1){left:0;top:50px;transform:rotate(-8deg)}
+.fan img:nth-child(2){right:0;top:0;transform:rotate(7deg);animation-delay:.12s}
+.fan img:nth-child(3){left:22%;top:130px;transform:rotate(-1deg);animation-delay:.24s}
+@keyframes rise{from{opacity:0;translate:0 40px}}
+.card{background:var(--s1);border:1px solid var(--ln);border-radius:22px;padding:30px}
+.grid{display:grid;gap:22px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.sub{color:var(--mu);max-width:60ch}
+.alt{background:var(--s1)}.alt .card{background:var(--bg)}
+.facts{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.fact{background:var(--s2);border-radius:14px;padding:12px 18px}.fact small{display:block;color:var(--mu)}
+.pill{display:inline-block;background:var(--s2);border-radius:8px;padding:2px 10px;font-size:.85rem;color:var(--pe);margin:0 6px 6px 0}
+.key{margin-top:22px;border-left:3px solid var(--gold);padding:6px 18px;color:var(--mu)}
+.proj .card{display:flex;flex-direction:column}
+.proj h3{margin-top:6px}.meta{font-size:.9rem;color:var(--mu)}
+.proj .btn{margin-top:auto;align-self:flex-start}
+.proj ul{margin-bottom:20px}
+.kw{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.kw img,.poster{width:100%;display:block;border-radius:14px;border:1px solid var(--ln);cursor:zoom-in;background:var(--s2)}
+.cat{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.grp{margin-top:56px}.grp h3{font-size:1.7rem;padding-bottom:12px;border-bottom:1px solid var(--ln);margin-bottom:24px}
+.pg{display:grid;gap:22px}
+.one{grid-template-columns:minmax(0,340px)}
+.four{grid-template-columns:repeat(4,1fr)}.three{grid-template-columns:repeat(3,1fr)}
+.pg figure{margin:0}.pg figcaption{margin-top:10px;font-weight:600;font-size:.95rem}
+.thanks{text-align:center}
+.thanks h2{font-size:clamp(2.6rem,8vw,5.5rem);font-weight:800}
+.thanks .sub{margin:0 auto 34px}
+.cn{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;text-align:left;max-width:760px;margin:0 auto 34px}
+.cn div{background:var(--s1);border:1px solid var(--ln);border-radius:16px;padding:16px 20px;overflow-wrap:anywhere}
+.cn small{display:block;color:var(--mu)}.cn a{color:var(--gold)}
+footer{text-align:center;color:var(--mu);padding:30px 0 40px;border-top:1px solid var(--ln);font-style:italic}
+#lb{position:fixed;inset:0;background:rgba(8,7,20,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+#lb.on{display:flex}#lb img{max-width:min(92vw,900px);max-height:88vh;border-radius:12px}
+#lb button{position:absolute;background:var(--s2);color:var(--tx);border:0;border-radius:50%;width:48px;height:48px;font-size:1.4rem;cursor:pointer}
+#lx{top:calc(16px + env(safe-area-inset-top,0px));right:16px}#lp{left:16px}#ln{right:16px}
+@media(max-width:860px){
+.links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 4%;gap:16px;border-bottom:1px solid var(--ln)}
+.links.on{display:flex}#mb{display:block}
+.hero .w,.g2,.g3,.cn{grid-template-columns:1fr}
+.four{grid-template-columns:repeat(2,1fr)}.fan{height:400px;max-width:420px;margin:auto;width:100%}
+section{padding:64px 0}}
+@media(max-width:520px){.four,.three{grid-template-columns:1fr}.kw{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.fan img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="#top">Divyadharshini<b>.</b></a><button id="mb" aria-label="Menu" aria-expanded="false">Menu</button>
+<div class="links" id="lk"><a href="#about">About</a><a href="#skills">Skills</a><a href="#internship">Internship</a><a href="#seo">SEO projects</a><a href="#design">Design</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero" id="top"><div class="w">
+<div>
+<h1>Digital Marketing Portfolio</h1>
+<p class="by">Presented by <b>DIVYADHARSHINI R</b><br>Digital Marketing Fresher</p>
+<div class="chips"><span class="chip">SEO</span><span class="chip">SEM</span><span class="chip">Social Media Marketing</span><span class="chip">Graphic Designing</span></div>
+<p class="tag">Creative Ideas. Strategic Thinking. Quick Learner.</p>
+<a class="btn b1" href="#seo">View my work</a> <a class="btn b2" href="#contact">Contact me</a>
+</div>
+<div class="fan"><img class="poster" src="images/learn-with-a-career-vision.webp" alt="Learn With a Career Vision poster"><img class="poster" src="images/think-bigger-learn-better.webp" alt="Think Bigger. Learn Better poster"><img class="poster" src="images/start-your-journey-to-success.webp" alt="Start Your Journey to Success poster"></div>
+</div></header>
+
+<section id="about" class="alt"><div class="w grid g2">
+<div><h2>About me</h2>
+<p>Hello! I am a Digital Marketing Fresher with a B.A. in English and professional training in Digital Marketing.</p>
+<p>I have completed a four-month Digital Marketing course, including a one-month internship. I have learned SEO, SEM, SMM, Poster Designing and Video Editing.</p>
+<p>I enjoy creating engaging content, designing creative visuals and exploring digital marketing strategies. I am looking forward to improving my skills and gaining practical experience in the digital marketing industry.</p></div>
+<div class="card"><h3>Education and training</h3>
+<div class="facts"><div class="fact"><small>Education</small>B.A. English</div><div class="fact"><small>Training</small>Digital Marketing – 4 Months</div><div class="fact"><small>Training</small>Internship – 1 Month</div></div></div>
+</div></section>
+
+<section id="skills"><div class="w"><h2>My skills</h2>
+<div class="grid g2" style="margin-top:30px">
+<div class="card"><h3>Search Engine Optimization (SEO)</h3><ul><li>Keyword Research</li><li>Primary and Secondary Keywords</li><li>Keyword Difficulty Analysis</li><li>Blog Writing</li><li>On-Page SEO Basics</li><li>SEO Content Optimization</li></ul></div>
+<div class="card"><h3>Search Engine Marketing (SEM)</h3><ul><li>Google Ads Fundamentals</li><li>Search Advertising Basics</li><li>Understanding Campaign Structure</li></ul></div>
+<div class="card"><h3>Social Media Marketing (SMM)</h3><ul><li>Social Media Content Creation</li><li>Instagram and Facebook Marketing</li><li>Social Media Post Planning</li><li>Audience Engagement Basics</li></ul></div>
+<div class="card"><h3>Graphic Designing and Video Editing</h3><ul><li>Adobe Photoshop</li><li>Social Media Poster Designing</li><li>Promotional Banner Designing</li><li>Basic Video Editing</li><li>Adobe Premiere Pro</li></ul></div>
+</div></div></section>
+
+<section id="internship" class="alt"><div class="w"><h2>My internship experience</h2>
+<div class="card" style="margin-top:30px"><div class="facts" style="margin:0 0 22px"><div class="fact"><small>Company</small>9 Yards Creation</div><div class="fact"><small>Duration</small>1 Month</div></div>
+<p>During my internship, I worked on blog writing projects for Shikshaa Simple Learn. My responsibilities included:</p>
+<ul><li>Researching primary and secondary keywords.</li><li>Checking keyword difficulty.</li><li>Selecting relevant keywords for blog topics.</li><li>Creating blog content with SEO considerations.</li><li>Using AI tools to improve grammar and make content corrections.</li><li>Poster Designs for Shikshaa</li></ul>
+<p class="key"><b>Key learning:</b> Gained practical exposure to keyword research, SEO content writing and Poster Designs.</p></div></div></section>
+
+<section id="seo"><div class="w"><h2>My SEO blog projects</h2>
+<div class="grid g3 proj" style="margin-top:30px">
+<div class="card"><span class="pill">Project 01</span><h3>Starting Your Career With Zero? These 4 Skills Can Change Everything in 2026</h3><p class="meta">Work completed</p>
+<ul><li>Selected relevant primary and secondary keywords.</li><li>Checked keyword difficulty.</li><li>Researched the topic.</li><li>Created SEO-focused blog content.</li><li>Used AI tools for corrections and content improvement.</li></ul>
+<a class="btn b2" href="https://www.shikshaalearn.com/blog/career-skills-for-2026" target="_blank" rel="noopener">Read the blog</a></div>
+<div class="card"><span class="pill">Project 02</span><h3>Guide for Beginners Diving into the Realm of Data Science</h3><p class="meta">Work completed</p>
+<ul><li>Researched relevant keywords.</li><li>Analysed keyword difficulty.</li><li>Created beginner-friendly blog content.</li><li>Focused on readability and SEO.</li></ul>
+<p class="meta">Project type: SEO Blog Writing<br>Internship: 9 Yards Creation<br>Content for: Shikshaa Simple Learn</p>
+<a class="btn b2" href="https://www.shikshaalearn.com/blog/Beginners-guide-for-data-science" target="_blank" rel="noopener">Read the blog</a></div>
+<div class="card"><span class="pill">Project 03</span><h3>Keyword Research &amp; Analysis</h3><p class="meta">Evidence included</p>
+<ul><li>Primary and secondary keyword selection</li><li>Keyword difficulty analysis</li><li>Relevant keyword research screenshots</li></ul>
+<p class="meta">Keyword ideas for shoes, mobiles, jewellery, dresses and tourist places, each tagged low or medium difficulty. Tap a page to enlarge.</p></div>
+</div>
+<div class="kw" style="margin-top:26px"><img class="poster" src="images/keyword-ideas-page-1.webp" loading="lazy" alt="Keyword ideas page 1: shoes and mobiles"><img class="poster" src="images/keyword-ideas-page-2.webp" loading="lazy" alt="Keyword ideas page 2: jewellery and dresses"><img class="poster" src="images/keyword-ideas-page-3.webp" loading="lazy" alt="Keyword ideas page 3: tourist places"></div>
+</div></section>
+
+<section id="design" class="alt"><div class="w"><h2>My creative works</h2>
+<p class="sub">I enjoy designing attractive and informative visuals for digital platforms.</p>
+<div class="card" style="margin-top:30px"><span class="pill">Project 04</span><h3>Poster Designing: Poster Designs for Upcoming Festivals &amp; Skill Development Programs</h3>
+<p>Created creative and eye-catching posters for festival celebrations and skill development institute promotions.</p>
+<div class="grid g2"><ul><li>Designed posters for upcoming festivals and special occasions.</li><li>Created promotional posters for skill development programs.</li><li>Designed educational and course-related creatives.</li><li>Used creative typography, colours and visual elements.</li><li>Created attractive designs using Adobe Photoshop.</li></ul>
+<div><span class="pill">Festival Celebration Posters</span><span class="pill">Skill Development Posters</span><span class="pill">Educational Institute Posters</span><span class="pill">Course Promotion Posters</span><span class="pill">Social Media Creatives</span><span class="pill">Promotional Advertisements</span><p class="meta" style="margin-top:10px">Software used: Adobe Photoshop</p></div></div></div>
+<div class="grp"><h3>Festival Poster Designs for Skill Development Institute</h3><div class="pg three"><figure><img class="poster" src="images/pongal-poster.webp" loading="lazy" alt="Pongal festival poster"><figcaption>Pongal Poster</figcaption></figure><figure><img class="poster" src="images/christmas-poster.webp" loading="lazy" alt="Merry Christmas festival poster"><figcaption>Christmas Poster</figcaption></figure><figure><img class="poster" src="images/new-year-poster.webp" loading="lazy" alt="Happy New Year 2027 festival poster"><figcaption>New Year Poster</figcaption></figure></div></div>
+<div class="grp"><h3>Skill Development Poster Designs</h3><div class="pg four">
+<figure><img class="poster" src="images/think-bigger-learn-better.webp" loading="lazy" alt="Think Bigger. Learn Better poster"><figcaption>Think Bigger. Learn Better</figcaption></figure>
+<figure><img class="poster" src="images/learn-with-a-career-vision.webp" loading="lazy" alt="Learn With a Career Vision poster"><figcaption>Learn With a Career Vision</figcaption></figure>
+<figure><img class="poster" src="images/from-skills-to-opportunities.webp" loading="lazy" alt="From Skills to Opportunities poster"><figcaption>From Skills to Opportunities</figcaption></figure>
+<figure><img class="poster" src="images/career-transformation.webp" loading="lazy" alt="Your Career Transformation Begins Here poster"><figcaption>Your Career Transformation Begins Here</figcaption></figure></div></div>
+</div></section>
+
+<section id="learn"><div class="w"><h2>My learning journey</h2>
+<div class="grid g2" style="margin-top:30px">
+<div class="card"><h3>SEO &amp; Content Creation</h3><p>Understanding keywords, keyword difficulty, blog writing and SEO-friendly content.</p></div>
+<div class="card"><h3>Social Media Marketing</h3><p>Creating engaging social media content and understanding platform marketing.</p></div>
+<div class="card"><h3>Graphic Designing</h3><p>Designing attractive posters, promotional creatives and digital advertisements.</p></div>
+<div class="card"><h3>Video Editing</h3><p>Learning to create and edit short promotional videos.</p></div></div>
+<h3 style="margin-top:44px">My strengths</h3>
+<div class="chips"><span class="chip">Creative Thinking</span><span class="chip">Willingness to Learn</span><span class="chip">Content Writing</span><span class="chip">Attention to Detail</span><span class="chip">Time Management</span><span class="chip">Adaptability</span></div>
+</div></section>
+
+<section id="contact" class="alt thanks"><div class="w"><h2>THANK YOU!</h2>
+<p class="sub">Thank you for taking the time to explore my portfolio. I am excited to begin my career in Digital Marketing, learn new skills and contribute to creative marketing projects.</p>
+<h3>Let’s connect</h3>
+<div class="cn"><div><small>Name</small>DIVYADHARSHINI R</div><div><small>Phone</small><a href="tel:9786031290">9786031290</a></div>
+<div><small>Email</small><a href="mailto:divyadharshiniradhakrishnan24@gmail.com">divyadharshiniradhakrishnan24@gmail.com</a></div>
+<div><small>LinkedIn</small><a href="https://www.linkedin.com/in/divyadharshini-radhakrishnan-4b9b41454/" target="_blank" rel="noopener">divyadharshini-radhakrishnan</a></div></div>
+<a class="btn b1" href="mailto:divyadharshiniradhakrishnan24@gmail.com">Send an email</a></div></section>
+<footer>Ready to Learn. Ready to Create. Ready to Grow.</footer>
+
+<div id="lb" role="dialog" aria-label="Image viewer"><button id="lx" aria-label="Close">×</button><button id="lp" aria-label="Previous">‹</button><img alt=""><button id="ln" aria-label="Next">›</button></div>
+<script>
+addEventListener("DOMContentLoaded",()=>{
+const mb=document.getElementById('mb'),lk=document.getElementById('lk');
+mb.onclick=()=>{const o=lk.classList.toggle('on');mb.setAttribute('aria-expanded',o)};
+lk.onclick=()=>lk.classList.remove('on');
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),ps=[...document.querySelectorAll('.poster')];let k=0;
+const show=n=>{k=(n+ps.length)%ps.length;li.src=ps[k].src;li.alt=ps[k].alt};
+ps.forEach((p,n)=>p.onclick=()=>{show(n);lb.classList.add('on')});
+lx.onclick=()=>lb.classList.remove('on');lp.onclick=()=>show(k-1);ln.onclick=()=>show(k+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
+});
+</script>
+</body>
+</html>
